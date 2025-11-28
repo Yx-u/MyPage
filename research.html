@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <title>Research | Yu Xu</title>
+    <meta name="description" content="Research projects of Yu Xu: IVUS virtual histology, diffusion-based IVUS–OCT fusion, motion correction and 65 MHz catheter development.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header glass">
+    <div class="container header-inner">
+        <div class="logo-block">
+            <a href="index.html" class="logo-text">
+                Yu Xu<span class="logo-sub"> · Biomedical AI</span>
+            </a>
+        </div>
+        <nav class="nav">
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="research.html" class="nav-link active">Research</a></li>
+                <li><a href="publications.html" class="nav-link">Publications</a></li>
+                <li><a href="experience.html" class="nav-link">Experience</a></li>
+            </ul>
+        </nav>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+            <span class="theme-icon">☀️</span>
+        </button>
+    </div>
+</header>
+
+<main>
+    <section class="section hero-subpage">
+        <div class="container">
+            <h1>Research</h1>
+            <p class="page-lead">
+                My research centers on intravascular ultrasound (IVUS), multimodal cardiovascular imaging,
+                and physics-informed deep learning models for RF signal analysis and clinical deployment.
+            </p>
+        </div>
+    </section>
+
+    <section class="section section-alt">
+        <div class="container">
+            <div class="accordion">
+                <!-- Project 1 -->
+                <article class="accordion-item open">
+                    <button class="accordion-header">
+                        <div>
+                            <h2>Virtual Histology for IVUS via Deep Learning</h2>
+                            <p class="meta">Project Lead · 2024.10 – 2025.08</p>
+                        </div>
+                        <span class="accordion-icon">−</span>
+                    </button>
+                    <div class="accordion-body">
+                        <p>
+                            Developed a complete pipeline for virtual histology in IVUS, including intima contour regression,
+                            calcification segmentation and automated quantification of vessel diameter, stenosis ratio
+                            and calcification angle, fully integrated into the commercial <strong>IVUSPlus</strong> software.
+                        </p>
+                        <ul class="bullet-list">
+                            <li>
+                                <strong>Contour regression:</strong> Built a contour regression model to address boundary
+                                ambiguity, noise and inter-layer similarity, achieving continuous and accurate intima delineation.
+                            </li>
+                            <li>
+                                <strong>Calcification segmentation:</strong> Designed a deep segmentation framework that
+                                <strong>jointly models IVUS images and RF signals</strong>, using a
+                                <strong>complex-valued, physics-constrained network</strong> for calcification angle detection
+                                (Dice = 0.93, IoU = 0.88 on internal validation).
+                            </li>
+                            <li>
+                                <strong>Deployment:</strong> Implemented high-efficiency C++ deployment; real-time inference
+                                and quantification have been validated in clinical workflow.
+                            </li>
+                            <li>
+                                <strong>Outputs:</strong> One accepted paper and one under review; models deployed in IVUSPlus.
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="accordion-item">
+                    <button class="accordion-header">
+                        <div>
+                            <h2>Diffusion-based IVUS–OCT Multimodal Fusion</h2>
+                            <p class="meta">Project Lead · 2025.05 – 2025.11</p>
+                        </div>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-body">
+                        <p>
+                            Proposed a multimodal diffusion framework to generate fused coronary vessel images
+                            that combine <strong>OCT-level resolution</strong> with <strong>IVUS-level penetration</strong>,
+                            providing enriched tissue information for lesion assessment.
+                        </p>
+                        <ul class="bullet-list">
+                            <li>
+                                Constructed a <strong>two-stage diffusion model</strong> tailored for unpaired / weakly paired
+                                IVUS–OCT data, enabling realistic cross-modality fusion without strict pixel-wise ground truth.
+                            </li>
+                            <li>
+                                Ensured <strong>structural fidelity, detail sharpness and modal consistency</strong> through
+                                multi-scale constraints and cross-modality consistency losses.
+                            </li>
+                            <li>
+                                Histology-based validation shows high agreement in lesion boundary and tissue-layer recognition,
+                                highlighting strong clinical applicability.
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="accordion-item">
+                    <button class="accordion-header">
+                        <div>
+                            <h2>Motion Correction for IVUS Sequences</h2>
+                            <p class="meta">Project Lead · 2025.02 – 2025.05</p>
+                        </div>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-body">
+                        <p>
+                            Addressed motion artifacts in IVUS sequences caused by catheter translation and cardiac cycles,
+                            improving the stability and reliability of downstream quantitative analysis.
+                        </p>
+                        <ul class="bullet-list">
+                            <li>
+                                Designed a motion correction framework combining deep motion estimation with affine transformation,
+                                with <strong>deformation regularization</strong> and <strong>structural consistency</strong> constraints.
+                            </li>
+                            <li>
+                                Quantitative and qualitative evaluations show visibly reduced motion distortion across frames.
+                            </li>
+                            <li>
+                                Provides a more stable basis for 3D reconstruction and longitudinal vessel assessment.
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="accordion-item">
+                    <button class="accordion-header">
+                        <div>
+                            <h2>65 MHz IVUS Catheter Development</h2>
+                            <p class="meta">Team Member · 2025.02 – 2025.06</p>
+                        </div>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-body">
+                        <p>
+                            Participated in the development of a high-frequency 65 MHz IVUS system at Bodong Medical
+                            Technology, contributing to signal processing and experimental validation.
+                        </p>
+                        <ul class="bullet-list">
+                            <li>
+                                Studied imaging characteristics and RF processing pipelines for a 65 MHz probe,
+                                focusing on near-field artifact suppression.
+                            </li>
+                            <li>
+                                Optimized RF post-processing algorithms to significantly reduce near-field artifacts.
+                            </li>
+                            <li>
+                                Collaborated with hardware and clinical teams to validate system performance in
+                                animal and ex vivo experiments, facilitating product iteration.
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+<footer class="site-footer">
+    <div class="container">
+        <p>© Yu Xu (余旭). All rights reserved. · Email: <a href="mailto:yu_xu2000@163.com">yu_xu2000@163.com</a></p>
+    </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
